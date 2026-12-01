@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EggSPEED – Program your Bafang BBS01/BBS02/BBSHD controller (OEM or BBS-FW) from your phone | Spot Robotics</title>
-  <meta name="description" content="EggSPEED reads and programs your Bafang BBS01/BBS02/BBSHD controller over USB or Bluetooth - on factory OEM firmware or BBS-FW. Live cockpit, full configuration, assist-level tuning. A modern alternative to the Speeed Bafang app. Validated writes, no firmware flashing.">
+  <meta name="description" content="EggSPEED reads and programs your Bafang BBS01/BBS02/BBSHD controller over USB, Bluetooth or an SW102 display - on factory OEM firmware or BBS-FW. Live cockpit, full configuration, assist-level tuning. A modern alternative to the Speeed Bafang app. Validated writes, no firmware flashing.">
   <meta name="author" content="Tomasz Pieczara">
   <meta property="og:title" content="EggSPEED – Bafang BBS01/BBS02/BBSHD configuration tool (OEM & BBS-FW)">
-  <meta property="og:description" content="Live cockpit, full controller configuration, and assist-level tuning for Bafang mid-drives, on OEM or BBS-FW firmware - with the Bafang programming cable over USB OTG, or a Bluetooth module.">
+  <meta property="og:description" content="Live cockpit, full controller configuration, and assist-level tuning for Bafang mid-drives, on OEM or BBS-FW firmware - with the Bafang programming cable over USB OTG, a Bluetooth module, or an SW102 display.">
   <meta property="og:url" content="https://spotrobotics.app/eggspeed/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://spotrobotics.app/icons/eggspeed.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="EggSPEED – Bafang BBS01/BBS02/BBSHD configuration tool (OEM & BBS-FW)">
-  <meta name="twitter:description" content="Live cockpit, full controller configuration, and assist-level tuning for Bafang mid-drives, on OEM or BBS-FW firmware - with the Bafang programming cable over USB OTG, or a Bluetooth module.">
+  <meta name="twitter:description" content="Live cockpit, full controller configuration, and assist-level tuning for Bafang mid-drives, on OEM or BBS-FW firmware - with the Bafang programming cable over USB OTG, a Bluetooth module, or an SW102 display.">
   <meta name="twitter:image" content="https://spotrobotics.app/icons/eggspeed.png">
   <link rel="canonical" href="https://spotrobotics.app/eggspeed/">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -280,7 +280,7 @@
     "name": "EggSPEED",
     "operatingSystem": "ANDROID",
     "applicationCategory": "UtilitiesApplication",
-    "description": "EggSPEED reads and programs your Bafang BBS01/BBS02/BBSHD controller over USB or Bluetooth - on factory OEM firmware or BBS-FW. Live cockpit, full configuration, assist-level tuning. Validated writes, no firmware flashing.",
+    "description": "EggSPEED reads and programs your Bafang BBS01/BBS02/BBSHD controller over USB, Bluetooth or an SW102 display - on factory OEM firmware or BBS-FW. Live cockpit, full configuration, assist-level tuning. Validated writes, no firmware flashing.",
     "url": "https://spotrobotics.app/eggspeed/",
     "image": "https://spotrobotics.app/icons/eggspeed.png",
     "installUrl": "https://play.google.com/store/apps/details?id=app.spotrobotics.eggspeed",
@@ -313,12 +313,12 @@
       </div>
       <div class="eyebrow">Bafang BBS01 / BBS02 / BBSHD programming tool - OEM &amp; BBS-FW</div>
       <h1>Program your Bafang controller, right from your phone.</h1>
-      <p class="lede">Connect with the Bafang programming cable over USB OTG, or wirelessly through a Bluetooth module, and see everything your controller has stored - live cockpit, full configuration, and assist-level tuning for BBS01/BBS02/BBSHD, on factory OEM firmware or BBS-FW. No PC needed.</p>
+      <p class="lede">Connect with the Bafang programming cable over USB OTG, wirelessly through a Bluetooth module, or through an SW102 display running SW102 custom firmware, and see everything your controller has stored - live cockpit, full configuration, and assist-level tuning for BBS01/BBS02/BBSHD, on factory OEM firmware or BBS-FW. No PC needed.</p>
       <div class="hero-ctas">
         <a class="btn-primary" href="https://play.google.com/store/apps/details?id=app.spotrobotics.eggspeed" target="_blank" rel="noopener">Get it on Google Play &rarr;</a>
         <a class="btn-github" href="https://github.com/moskil2/EggSPEED" target="_blank" rel="noopener">View on GitHub &rarr;</a>
         <a class="btn-github" href="/eggspeed/EggSPEED_Manual_v0.8.0.pdf" download>User Manual (PDF) &darr;</a>
-        <span class="badge-warn">USB OTG or Bluetooth module required</span>
+        <span class="badge-warn">USB OTG, Bluetooth module or SW102 display required</span>
       </div>
       <div class="hero-foot mono">
         <span>~3 MB</span>
@@ -353,7 +353,7 @@
       <div class="step-card">
         <div class="step-head"><span class="step-num">1</span><span class="title">Connect</span></div>
         <div class="step-shot"><img src="img/30_ConnectBluetooth.jpg" alt="Connect screen with Bluetooth selected" width="480" height="1040"></div>
-        <p>Plug the Bafang programming cable between your phone and the controller over USB OTG, or pick your paired Bluetooth module in Settings - EggSPEED identifies the controller automatically.</p>
+        <p>Plug the Bafang programming cable between your phone and the controller over USB OTG, or pick your paired Bluetooth module in Settings - EggSPEED identifies the controller automatically. With an SW102 display, choose SW102_BT and search for it - no pairing needed.</p>
       </div>
       <div class="step-card">
         <div class="step-head"><span class="step-num">2</span><span class="title">Read everything</span></div>
@@ -585,6 +585,8 @@
       <h2>No cable between your phone and the bike.</h2>
       <p>Besides the USB OTG programming cable, EggSPEED can talk to your controller over <strong>Bluetooth</strong>, through an additional Bluetooth module connected in place of the display. Pair it once in your phone's Bluetooth settings, pick it in Settings &gt; Connection, and everything works wirelessly - cockpit, configuration and writes. Tested on OEM Bafang and BBS-FW.</p>
       <p>Need a module? The build guide is on <a href="https://github.com/moskil2/UART-BT-Konwerter" target="_blank" rel="noopener" class="link-muted" style="font-size:17px;">GitHub</a>.</p>
+      <p>Or connect through an <a href="/sw102/" class="link-muted" style="font-size:17px;">SW102 display</a> with SW102 custom firmware 0.2.8 or newer: the display keeps controlling the bike, the phone shows live data, changes assist level, light and Normal/Sport, and programs the controller through the display.</p>
+      <div style="position:relative; padding-bottom:56.25%; height:0; margin-top:4px; border-radius:24px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,0.55);"><iframe src="https://www.youtube.com/embed/5AYkMf7aeTs" title="SW102 + EggSPEED connection video" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
     </div>
     <div class="shot-row">
       <img src="img/31_SettingsConnection.jpg" alt="Settings, Connection: USB OTG Wire or Bluetooth">
@@ -640,8 +642,8 @@
         </div>
         <div class="feature-card">
           <span class="feature-glyph mono">USB</span>
-          <div class="title">USB OTG or Bluetooth</div>
-          <p>One cable to the Bafang programming port, or a <a href="https://github.com/moskil2/UART-BT-Konwerter" target="_blank" rel="noopener" class="link-muted" style="font-size:14px;">DIY Bluetooth module</a> connected in place of the display - fully wireless, tested on OEM Bafang and BBS-FW.</p>
+          <div class="title">USB OTG, Bluetooth or SW102</div>
+          <p>One cable to the Bafang programming port, or a <a href="https://github.com/moskil2/UART-BT-Konwerter" target="_blank" rel="noopener" class="link-muted" style="font-size:14px;">DIY Bluetooth module</a> connected in place of the display - fully wireless, tested on OEM Bafang and BBS-FW - or an SW102 display with SW102 custom firmware.</p>
         </div>
         <div class="feature-card">
           <span class="feature-glyph mono">CFG</span>
@@ -728,7 +730,7 @@
       <div>
         <span class="privacy-badge">&check;</span>
         <h2>Nothing leaves your phone.</h2>
-        <p>EggSPEED talks to your controller only over the USB cable or your own Bluetooth module - no internet permission is requested at all. It's confirmed in the app's own privacy policy.</p>
+        <p>EggSPEED talks to your controller only over the USB cable, your own Bluetooth module or the SW102 display - no internet permission is requested at all. It's confirmed in the app's own privacy policy.</p>
       </div>
       <div class="privacy-points">
         <div><span class="check">&check;</span><span class="label">No internet access requested</span></div>
@@ -748,7 +750,7 @@
       <span class="sep">|</span>
       <span>~3 MB</span>
       <span class="sep">|</span>
-      <span>USB OTG + Bafang programming cable, or a Bluetooth module</span>
+      <span>USB OTG + Bafang programming cable, a Bluetooth module, or an SW102 display (SW102_BAF 0.2.8+)</span>
     </div>
   </section>
 
