@@ -93,7 +93,7 @@
     /* how it works */
     .section-head { text-align: center; margin-bottom: 56px; }
     .section-head h2 { font-size: 38px; font-weight: 800; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
-    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
     .step-card { background: #1f2128; border-radius: 26px; padding: 24px; display: flex; flex-direction: column; gap: 18px; }
     .step-head { display: flex; align-items: center; gap: 10px; }
     .step-num {
@@ -212,7 +212,7 @@
       .hero { grid-template-columns: 1fr; padding-top: 40px; gap: 40px; }
       .hero-visual { order: -1; }
       .hero h1 { font-size: 38px; }
-      .steps { grid-template-columns: repeat(2, 1fr); }
+      .steps { grid-template-columns: repeat(3, 1fr); gap: 16px; }
       .feature-grid { grid-template-columns: repeat(2, 1fr); }
       .anydevice { grid-template-columns: 1fr; gap: 32px; }
       .privacy { grid-template-columns: 1fr; padding: 40px; }
@@ -230,6 +230,9 @@
     }
     /* TubeAUTO: landscape car screenshots (no phone frame) */
     .step-shot img.flat { border-radius: 14px; }
+    .step-card.step-wide { display: grid; grid-template-columns: 1fr 1.6fr; gap: 28px; align-items: center; margin-top: 28px; }
+    .step-text { display: flex; flex-direction: column; gap: 18px; }
+    @media (max-width: 880px) { .step-card.step-wide { grid-template-columns: 1fr; gap: 18px; margin-top: 16px; } }
     .wide-shot img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
   </style>
   <script type="application/ld+json">
@@ -361,11 +364,13 @@
         <div class="step-shot"><img src="/tubeauto/img/04_ublock.png" alt="Ekran uBlock z zainstalowaną wersją i przyciskami aktualizacji" width="600" height="976"></div>
         <p>uBlock Origin jest wbudowany. Sprawdzaj aktualizacje i odświeżaj listy filtrów z telefonu.</p>
       </div>
-      <div class="step-card">
+    </div>
+    <div class="step-card step-wide">
+      <div class="step-text">
         <div class="step-head"><span class="step-num">4</span><span class="title">Otwórz w samochodzie</span></div>
-        <div class="step-shot"><img class="flat" src="/tubeauto/img/android-auto-apps.jpg" alt="TubeAUTO na liście aplikacji Android Auto" width="1005" height="596"></div>
         <p>Podłącz telefon do samochodu i otwórz <strong>TubeAUTO</strong> z listy aplikacji w samochodzie.</p>
       </div>
+      <div class="step-shot"><img class="flat" src="/tubeauto/img/android-auto-apps.jpg" alt="TubeAUTO na liście aplikacji Android Auto" width="1005" height="596"></div>
     </div>
   </section>
 
