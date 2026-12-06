@@ -1128,4 +1128,130 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://spotrobotics.app/tubeauto/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/de/tubeauto/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/fr/tubeauto/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/pl/tubeauto/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/no/tubeauto/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/tubeauto/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/de/tubeauto/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/fr/tubeauto/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/pl/tubeauto/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/no/tubeauto/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spotrobotics.app/de/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://spotrobotics.app/fr/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spotrobotics.app/pl/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://spotrobotics.app/no/tubeauto/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spotrobotics.app/tubeauto/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://spotrobotics.app/tubeauto/terms.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
