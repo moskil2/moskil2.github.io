@@ -127,6 +127,15 @@
     .feature-card .title { font-weight: 700; font-size: 16px; }
     .feature-card p { margin: 0; color: #a8a49a; font-size: 14px; line-height: 1.5; }
 
+    /* formats & options */
+    .formats-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px 96px; }
+    .format-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 24px; }
+    .options-card { background: #1f2128; border-radius: 22px; padding: 32px; }
+    .options-card .title { font-weight: 700; font-size: 18px; margin-bottom: 20px; }
+    .options-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 40px; }
+    .options-list p { margin: 0; color: #a8a49a; font-size: 14.5px; line-height: 1.5; }
+    .options-list p strong { color: #f3f1ea; }
+
     /* two-column highlight sections */
     .anydevice {
       max-width: 1200px; margin: 0 auto; padding: 96px 32px;
@@ -214,6 +223,7 @@
       .hero h1 { font-size: 38px; }
       .steps { grid-template-columns: repeat(2, 1fr); }
       .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      .format-grid, .options-list { grid-template-columns: 1fr; }
       .anydevice { grid-template-columns: 1fr; gap: 32px; }
       .privacy { grid-template-columns: 1fr; padding: 40px; }
       .privacy-points { grid-template-columns: 1fr; }
@@ -225,7 +235,8 @@
       .feature-grid { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr; }
       .shot-row img { width: calc(50% - 10px); }
-      .privacy-wrap, .final-cta-wrap, .footnote-wrap { padding-left: 16px; padding-right: 16px; }
+      .privacy-wrap, .final-cta-wrap, .footnote-wrap, .formats-wrap { padding-left: 16px; padding-right: 16px; }
+      .options-card { padding: 26px; }
       .footnote-pill { border-radius: 24px; padding: 16px 20px; }
     }
   </style>
@@ -260,7 +271,12 @@
       {
         "@type": "Question",
         "name": "Hvilke videoer kan jeg komprimere?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Videoene du velger i bildevelgeren i Android, eller deler til VidPressor fra en annen app, for eksempel galleriet. Resultatet er en MP4-fil med H.264, eller H.265 eller AV1 når telefonen kan kode dem." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Videofiler på telefonen, for eksempel MP4, MOV, MKV, WebM og 3GP, så lenge telefonen kan dekode dem. Velg dem i bildevelgeren i Android eller del dem til VidPressor fra en annen app, for eksempel galleriet. Resultatet er alltid en MP4-fil." }
+      },
+      {
+        "@type": "Question",
+        "name": "Kan den komprimere MP3 eller bilder?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Nei. VidPressor fungerer bare med videoer. Den komprimerer ikke lydfiler som MP3, og heller ikke bilder. Den kan derimot fjerne lydsporet fra en video." }
       },
       {
         "@type": "Question",
@@ -353,6 +369,44 @@
         <div class="step-head"><span class="step-num">4</span><span class="title">Lagre og del</span></div>
         <div class="step-shot"><img src="/vidpressor/img/05_done.png" alt="Ferdige videoer med ny størrelse og Del-knapper" width="600" height="993"></div>
         <p>Ferdige filer lagres automatisk. Del dem med en gang eller finn dem i galleriet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATS & OPTIONS -->
+  <section class="formats-wrap">
+    <div class="section-head">
+      <div class="eyebrow">Formater og valg</div>
+      <h2>Hva VidPressor komprimerer.</h2>
+    </div>
+    <div class="format-grid">
+      <div class="feature-card">
+        <span class="feature-glyph mono">INN</span>
+        <div class="title">Hva som går inn</div>
+        <p>Videofiler fra telefonen, for eksempel MP4, MOV, MKV, WebM og 3GP, så lenge telefonen kan dekode dem. Velg dem i bildevelgeren eller del dem fra en annen app.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">UT</span>
+        <div class="title">Hva som kommer ut</div>
+        <p>Alltid en MP4-fil. Video i H.264, H.265 eller AV1 (de to siste når telefonen kan kode dem), lyd i AAC. Uendret AAC-lyd kopieres som den er.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">&times;</span>
+        <div class="title">Ikke for lyd eller bilder</div>
+        <p>VidPressor fungerer bare med videoer. Den komprimerer ikke MP3 eller andre lydfiler, og heller ikke bilder.</p>
+      </div>
+    </div>
+    <div class="options-card">
+      <div class="title">Komprimeringsvalg</div>
+      <div class="options-list">
+        <p><strong>Kvalitetsforhåndsvalg:</strong> Høy (samme oppløsning, lavere bitrate), Middels (1080p, 30 fps) og Lav (720p, 30 fps).</p>
+        <p><strong>Målstørrelse:</strong> størrelsen du vil ha i MB, fra ferdige forhåndsvalg (10 MB til 8 GB) eller dine egne.</p>
+        <p><strong>Kodek:</strong> H.264 for best kompatibilitet, H.265 eller AV1 for mindre filer.</p>
+        <p><strong>Oppløsning:</strong> original, 8K, 4K, 2K, 1080p, 720p, 540p, 480p eller &frac34; - bare lavere enn originalen.</p>
+        <p><strong>Bildefrekvens:</strong> original, 60 eller 30 fps - bare lavere enn originalen.</p>
+        <p><strong>Lyd:</strong> bitrate fra 64 til 320 kbps, volum fra 0 til 200 %, eller ingen lydspor i det hele tatt.</p>
+        <p><strong>HDR:</strong> beholdes med AV1. Med andre kodeker gjør noen telefoner det om til SDR.</p>
+        <p><strong>Anslått størrelse:</strong> vises for hver fil før du starter, så du vet hva du får.</p>
       </div>
     </div>
   </section>
@@ -499,7 +553,11 @@
       </details>
       <details class="faq-item">
         <summary>Hvilke videoer kan jeg komprimere?</summary>
-        <p>Videoene du velger i bildevelgeren i Android, eller deler til VidPressor fra en annen app, for eksempel galleriet. Resultatet er en MP4-fil med H.264, eller H.265 eller AV1 når telefonen kan kode dem.</p>
+        <p>Videofiler på telefonen, for eksempel MP4, MOV, MKV, WebM og 3GP, så lenge telefonen kan dekode dem. Velg dem i bildevelgeren i Android eller del dem til VidPressor fra en annen app, for eksempel galleriet. Resultatet er alltid en MP4-fil.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Kan den komprimere MP3 eller bilder?</summary>
+        <p>Nei. VidPressor fungerer bare med videoer. Den komprimerer ikke lydfiler som MP3, og heller ikke bilder. Den kan derimot fjerne lydsporet fra en video.</p>
       </details>
       <details class="faq-item">
         <summary>Kan jeg lukke appen mens den komprimerer?</summary>

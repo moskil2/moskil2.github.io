@@ -127,6 +127,15 @@
     .feature-card .title { font-weight: 700; font-size: 16px; }
     .feature-card p { margin: 0; color: #a8a49a; font-size: 14px; line-height: 1.5; }
 
+    /* formats & options */
+    .formats-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px 96px; }
+    .format-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 24px; }
+    .options-card { background: #1f2128; border-radius: 22px; padding: 32px; }
+    .options-card .title { font-weight: 700; font-size: 18px; margin-bottom: 20px; }
+    .options-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 40px; }
+    .options-list p { margin: 0; color: #a8a49a; font-size: 14.5px; line-height: 1.5; }
+    .options-list p strong { color: #f3f1ea; }
+
     /* two-column highlight sections */
     .anydevice {
       max-width: 1200px; margin: 0 auto; padding: 96px 32px;
@@ -214,6 +223,7 @@
       .hero h1 { font-size: 38px; }
       .steps { grid-template-columns: repeat(2, 1fr); }
       .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      .format-grid, .options-list { grid-template-columns: 1fr; }
       .anydevice { grid-template-columns: 1fr; gap: 32px; }
       .privacy { grid-template-columns: 1fr; padding: 40px; }
       .privacy-points { grid-template-columns: 1fr; }
@@ -225,7 +235,8 @@
       .feature-grid { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr; }
       .shot-row img { width: calc(50% - 10px); }
-      .privacy-wrap, .final-cta-wrap, .footnote-wrap { padding-left: 16px; padding-right: 16px; }
+      .privacy-wrap, .final-cta-wrap, .footnote-wrap, .formats-wrap { padding-left: 16px; padding-right: 16px; }
+      .options-card { padding: 26px; }
       .footnote-pill { border-radius: 24px; padding: 16px 20px; }
     }
   </style>
@@ -260,7 +271,12 @@
       {
         "@type": "Question",
         "name": "Jakie filmy mogę kompresować?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Filmy wybrane w systemowym selektorze zdjęć Androida albo udostępnione do VidPressor z innej aplikacji, na przykład z galerii. Wynik to plik MP4 z H.264 albo z H.265 lub AV1, jeśli telefon potrafi je zakodować." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Pliki wideo z telefonu, na przykład MP4, MOV, MKV, WebM i 3GP, o ile telefon potrafi je zdekodować. Wybierz je w systemowym selektorze zdjęć Androida albo udostępnij do VidPressor z innej aplikacji, na przykład z galerii. Wynik to zawsze plik MP4." }
+      },
+      {
+        "@type": "Question",
+        "name": "Czy kompresuje pliki MP3 albo zdjęcia?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Nie. VidPressor działa tylko z filmami. Nie kompresuje plików dźwiękowych takich jak MP3 ani zdjęć. Może za to usunąć ścieżkę dźwiękową z filmu." }
       },
       {
         "@type": "Question",
@@ -353,6 +369,44 @@
         <div class="step-head"><span class="step-num">4</span><span class="title">Zapisz i udostępnij</span></div>
         <div class="step-shot"><img src="/vidpressor/img/05_done.png" alt="Gotowe filmy z nowym rozmiarem i przyciskami Udostępnij" width="600" height="993"></div>
         <p>Gotowe pliki zapisują się same. Udostępnij je od razu albo znajdź w galerii.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATS & OPTIONS -->
+  <section class="formats-wrap">
+    <div class="section-head">
+      <div class="eyebrow">Formaty i opcje</div>
+      <h2>Co kompresuje VidPressor.</h2>
+    </div>
+    <div class="format-grid">
+      <div class="feature-card">
+        <span class="feature-glyph mono">WE</span>
+        <div class="title">Co wchodzi</div>
+        <p>Pliki wideo z telefonu, na przykład MP4, MOV, MKV, WebM i 3GP, o ile telefon potrafi je zdekodować. Wybierz je w selektorze zdjęć albo udostępnij z innej aplikacji.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">WY</span>
+        <div class="title">Co wychodzi</div>
+        <p>Zawsze plik MP4. Obraz w H.264, H.265 albo AV1 (dwa ostatnie, jeśli telefon potrafi w nich kodować), dźwięk w AAC. Niezmieniony dźwięk AAC jest kopiowany bez zmian.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">&times;</span>
+        <div class="title">Nie do dźwięku ani zdjęć</div>
+        <p>VidPressor działa tylko z filmami. Nie kompresuje plików MP3 ani innych plików dźwiękowych i nie kompresuje zdjęć.</p>
+      </div>
+    </div>
+    <div class="options-card">
+      <div class="title">Opcje kompresji</div>
+      <div class="options-list">
+        <p><strong>Presety jakości:</strong> Wysoka (ta sama rozdzielczość, niższy bitrate), Średnia (1080p, 30 kl./s) i Niska (720p, 30 kl./s).</p>
+        <p><strong>Rozmiar docelowy:</strong> żądany rozmiar w MB, z gotowych presetów (od 10 MB do 8 GB) albo własny.</p>
+        <p><strong>Kodek:</strong> H.264 dla najszerszej zgodności, H.265 albo AV1 dla mniejszych plików.</p>
+        <p><strong>Rozdzielczość:</strong> oryginalna, 8K, 4K, 2K, 1080p, 720p, 540p, 480p albo &frac34; - tylko niższa od oryginału.</p>
+        <p><strong>Liczba klatek:</strong> oryginalna, 60 albo 30 kl./s - tylko niższa od oryginału.</p>
+        <p><strong>Dźwięk:</strong> bitrate od 64 do 320 kb/s, głośność od 0 do 200% albo całkiem bez ścieżki dźwiękowej.</p>
+        <p><strong>HDR:</strong> zachowany przy AV1. Przy innych kodekach niektóre telefony zamieniają go na SDR.</p>
+        <p><strong>Szacowany rozmiar:</strong> widoczny dla każdego pliku przed startem, żeby było wiadomo, co wyjdzie.</p>
       </div>
     </div>
   </section>
@@ -499,7 +553,11 @@
       </details>
       <details class="faq-item">
         <summary>Jakie filmy mogę kompresować?</summary>
-        <p>Filmy wybrane w systemowym selektorze zdjęć Androida albo udostępnione do VidPressor z innej aplikacji, na przykład z galerii. Wynik to plik MP4 z H.264 albo z H.265 lub AV1, jeśli telefon potrafi je zakodować.</p>
+        <p>Pliki wideo z telefonu, na przykład MP4, MOV, MKV, WebM i 3GP, o ile telefon potrafi je zdekodować. Wybierz je w systemowym selektorze zdjęć Androida albo udostępnij do VidPressor z innej aplikacji, na przykład z galerii. Wynik to zawsze plik MP4.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Czy kompresuje pliki MP3 albo zdjęcia?</summary>
+        <p>Nie. VidPressor działa tylko z filmami. Nie kompresuje plików dźwiękowych takich jak MP3 ani zdjęć. Może za to usunąć ścieżkę dźwiękową z filmu.</p>
       </details>
       <details class="faq-item">
         <summary>Czy mogę zamknąć aplikację w trakcie kompresji?</summary>

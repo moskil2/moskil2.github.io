@@ -127,6 +127,15 @@
     .feature-card .title { font-weight: 700; font-size: 16px; }
     .feature-card p { margin: 0; color: #a8a49a; font-size: 14px; line-height: 1.5; }
 
+    /* formats & options */
+    .formats-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px 96px; }
+    .format-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 24px; }
+    .options-card { background: #1f2128; border-radius: 22px; padding: 32px; }
+    .options-card .title { font-weight: 700; font-size: 18px; margin-bottom: 20px; }
+    .options-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 40px; }
+    .options-list p { margin: 0; color: #a8a49a; font-size: 14.5px; line-height: 1.5; }
+    .options-list p strong { color: #f3f1ea; }
+
     /* two-column highlight sections */
     .anydevice {
       max-width: 1200px; margin: 0 auto; padding: 96px 32px;
@@ -214,6 +223,7 @@
       .hero h1 { font-size: 38px; }
       .steps { grid-template-columns: repeat(2, 1fr); }
       .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      .format-grid, .options-list { grid-template-columns: 1fr; }
       .anydevice { grid-template-columns: 1fr; gap: 32px; }
       .privacy { grid-template-columns: 1fr; padding: 40px; }
       .privacy-points { grid-template-columns: 1fr; }
@@ -225,7 +235,8 @@
       .feature-grid { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr; }
       .shot-row img { width: calc(50% - 10px); }
-      .privacy-wrap, .final-cta-wrap, .footnote-wrap { padding-left: 16px; padding-right: 16px; }
+      .privacy-wrap, .final-cta-wrap, .footnote-wrap, .formats-wrap { padding-left: 16px; padding-right: 16px; }
+      .options-card { padding: 26px; }
       .footnote-pill { border-radius: 24px; padding: 16px 20px; }
     }
   </style>
@@ -260,7 +271,12 @@
       {
         "@type": "Question",
         "name": "Which videos can I compress?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The videos you pick in the Android photo picker or share to VidPressor from another app, such as your gallery. The result is an MP4 file with H.264, or H.265 or AV1 when your phone can encode them." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Video files on your phone, such as MP4, MOV, MKV, WebM and 3GP, as long as your phone can decode them. Pick them in the Android photo picker or share them to VidPressor from another app, such as your gallery. The result is always an MP4 file." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can it compress MP3s or photos?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. VidPressor works only with videos. It does not compress audio files such as MP3, or photos. It can, however, remove the audio track from a video." }
       },
       {
         "@type": "Question",
@@ -353,6 +369,44 @@
         <div class="step-head"><span class="step-num">4</span><span class="title">Save and share</span></div>
         <div class="step-shot"><img src="img/05_done.png" alt="Finished videos with their new sizes and Share buttons" width="600" height="993"></div>
         <p>Finished files are saved automatically. Share them right away or find them in your gallery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATS & OPTIONS -->
+  <section class="formats-wrap">
+    <div class="section-head">
+      <div class="eyebrow">Formats &amp; options</div>
+      <h2>What VidPressor compresses.</h2>
+    </div>
+    <div class="format-grid">
+      <div class="feature-card">
+        <span class="feature-glyph mono">IN</span>
+        <div class="title">What goes in</div>
+        <p>Video files from your phone, such as MP4, MOV, MKV, WebM and 3GP, as long as your phone can decode them. Pick them in the photo picker or share them from another app.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">OUT</span>
+        <div class="title">What comes out</div>
+        <p>Always an MP4 file. Video in H.264, H.265 or AV1 (the last two when your phone can encode them), audio in AAC. Unchanged AAC audio is copied as it is.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">&times;</span>
+        <div class="title">Not for audio or photos</div>
+        <p>VidPressor works only with videos. It does not compress MP3s or other audio files, and it does not compress photos.</p>
+      </div>
+    </div>
+    <div class="options-card">
+      <div class="title">Compression options</div>
+      <div class="options-list">
+        <p><strong>Quality presets:</strong> High (same resolution, lower bitrate), Medium (1080p, 30 fps) and Low (720p, 30 fps).</p>
+        <p><strong>Target size:</strong> the size you want in MB, from ready presets (10 MB to 8 GB) or your own.</p>
+        <p><strong>Codec:</strong> H.264 for the widest compatibility, H.265 or AV1 for smaller files.</p>
+        <p><strong>Resolution:</strong> original, 8K, 4K, 2K, 1080p, 720p, 540p, 480p or &frac34; - only sizes below the original.</p>
+        <p><strong>Framerate:</strong> original, 60 or 30 fps - only below the original.</p>
+        <p><strong>Audio:</strong> bitrate from 64 to 320 kbps, volume from 0 to 200%, or no audio track at all.</p>
+        <p><strong>HDR:</strong> kept with AV1. With other codecs some phones turn it into SDR.</p>
+        <p><strong>Estimated size:</strong> shown for every file before you start, so you know what you will get.</p>
       </div>
     </div>
   </section>
@@ -499,7 +553,11 @@
       </details>
       <details class="faq-item">
         <summary>Which videos can I compress?</summary>
-        <p>The videos you pick in the Android photo picker or share to VidPressor from another app, such as your gallery. The result is an MP4 file with H.264, or H.265 or AV1 when your phone can encode them.</p>
+        <p>Video files on your phone, such as MP4, MOV, MKV, WebM and 3GP, as long as your phone can decode them. Pick them in the Android photo picker or share them to VidPressor from another app, such as your gallery. The result is always an MP4 file.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can it compress MP3s or photos?</summary>
+        <p>No. VidPressor works only with videos. It does not compress audio files such as MP3, or photos. It can, however, remove the audio track from a video.</p>
       </details>
       <details class="faq-item">
         <summary>Can I close the app while it compresses?</summary>

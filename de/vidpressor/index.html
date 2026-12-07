@@ -127,6 +127,15 @@
     .feature-card .title { font-weight: 700; font-size: 16px; }
     .feature-card p { margin: 0; color: #a8a49a; font-size: 14px; line-height: 1.5; }
 
+    /* formats & options */
+    .formats-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px 96px; }
+    .format-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 24px; }
+    .options-card { background: #1f2128; border-radius: 22px; padding: 32px; }
+    .options-card .title { font-weight: 700; font-size: 18px; margin-bottom: 20px; }
+    .options-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 40px; }
+    .options-list p { margin: 0; color: #a8a49a; font-size: 14.5px; line-height: 1.5; }
+    .options-list p strong { color: #f3f1ea; }
+
     /* two-column highlight sections */
     .anydevice {
       max-width: 1200px; margin: 0 auto; padding: 96px 32px;
@@ -214,6 +223,7 @@
       .hero h1 { font-size: 38px; }
       .steps { grid-template-columns: repeat(2, 1fr); }
       .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      .format-grid, .options-list { grid-template-columns: 1fr; }
       .anydevice { grid-template-columns: 1fr; gap: 32px; }
       .privacy { grid-template-columns: 1fr; padding: 40px; }
       .privacy-points { grid-template-columns: 1fr; }
@@ -225,7 +235,8 @@
       .feature-grid { grid-template-columns: 1fr; }
       .steps { grid-template-columns: 1fr; }
       .shot-row img { width: calc(50% - 10px); }
-      .privacy-wrap, .final-cta-wrap, .footnote-wrap { padding-left: 16px; padding-right: 16px; }
+      .privacy-wrap, .final-cta-wrap, .footnote-wrap, .formats-wrap { padding-left: 16px; padding-right: 16px; }
+      .options-card { padding: 26px; }
       .footnote-pill { border-radius: 24px; padding: 16px 20px; }
     }
   </style>
@@ -260,7 +271,12 @@
       {
         "@type": "Question",
         "name": "Welche Videos kann ich komprimieren?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Die Videos, die du in der Android-Fotoauswahl wählst oder aus einer anderen App, zum Beispiel deiner Galerie, mit VidPressor teilst. Das Ergebnis ist eine MP4-Datei mit H.264, oder mit H.265 oder AV1, wenn dein Handy sie kodieren kann." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Videodateien auf deinem Handy, zum Beispiel MP4, MOV, MKV, WebM und 3GP, sofern dein Handy sie dekodieren kann. Wähle sie in der Android-Fotoauswahl oder teile sie aus einer anderen App, zum Beispiel deiner Galerie, mit VidPressor. Das Ergebnis ist immer eine MP4-Datei." }
+      },
+      {
+        "@type": "Question",
+        "name": "Kann die App MP3s oder Fotos komprimieren?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Nein. VidPressor arbeitet nur mit Videos. Die App komprimiert keine Audiodateien wie MP3 und keine Fotos. Sie kann aber die Tonspur aus einem Video entfernen." }
       },
       {
         "@type": "Question",
@@ -353,6 +369,44 @@
         <div class="step-head"><span class="step-num">4</span><span class="title">Speichern und teilen</span></div>
         <div class="step-shot"><img src="/vidpressor/img/05_done.png" alt="Fertige Videos mit ihren neuen Größen und Teilen-Tasten" width="600" height="993"></div>
         <p>Fertige Dateien werden automatisch gespeichert. Teile sie sofort oder finde sie in deiner Galerie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATS & OPTIONS -->
+  <section class="formats-wrap">
+    <div class="section-head">
+      <div class="eyebrow">Formate &amp; Optionen</div>
+      <h2>Was VidPressor komprimiert.</h2>
+    </div>
+    <div class="format-grid">
+      <div class="feature-card">
+        <span class="feature-glyph mono">EIN</span>
+        <div class="title">Was hineingeht</div>
+        <p>Videodateien von deinem Handy, zum Beispiel MP4, MOV, MKV, WebM und 3GP, sofern dein Handy sie dekodieren kann. Wähle sie in der Fotoauswahl oder teile sie aus einer anderen App.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">AUS</span>
+        <div class="title">Was herauskommt</div>
+        <p>Immer eine MP4-Datei. Video in H.264, H.265 oder AV1 (die letzten beiden, wenn dein Handy sie kodieren kann), Audio in AAC. Unverändertes AAC-Audio wird so kopiert, wie es ist.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-glyph mono">&times;</span>
+        <div class="title">Nicht für Audio oder Fotos</div>
+        <p>VidPressor arbeitet nur mit Videos. Die App komprimiert keine MP3s oder anderen Audiodateien und auch keine Fotos.</p>
+      </div>
+    </div>
+    <div class="options-card">
+      <div class="title">Komprimierungsoptionen</div>
+      <div class="options-list">
+        <p><strong>Qualitätsvorlagen:</strong> Hoch (gleiche Auflösung, niedrigere Bitrate), Mittel (1080p, 30 fps) und Niedrig (720p, 30 fps).</p>
+        <p><strong>Zielgröße:</strong> die gewünschte Größe in MB, aus fertigen Vorlagen (10 MB bis 8 GB) oder eigenen.</p>
+        <p><strong>Codec:</strong> H.264 für die beste Kompatibilität, H.265 oder AV1 für kleinere Dateien.</p>
+        <p><strong>Auflösung:</strong> Original, 8K, 4K, 2K, 1080p, 720p, 540p, 480p oder &frac34; - nur Größen unter dem Original.</p>
+        <p><strong>Bildrate:</strong> Original, 60 oder 30 fps - nur unter dem Original.</p>
+        <p><strong>Audio:</strong> Bitrate von 64 bis 320 kbps, Lautstärke von 0 bis 200 % oder ganz ohne Tonspur.</p>
+        <p><strong>HDR:</strong> bleibt mit AV1 erhalten. Mit anderen Codecs wandeln manche Handys es in SDR um.</p>
+        <p><strong>Geschätzte Größe:</strong> wird für jede Datei vor dem Start angezeigt, damit du weißt, was du bekommst.</p>
       </div>
     </div>
   </section>
@@ -499,7 +553,11 @@
       </details>
       <details class="faq-item">
         <summary>Welche Videos kann ich komprimieren?</summary>
-        <p>Die Videos, die du in der Android-Fotoauswahl wählst oder aus einer anderen App, zum Beispiel deiner Galerie, mit VidPressor teilst. Das Ergebnis ist eine MP4-Datei mit H.264, oder mit H.265 oder AV1, wenn dein Handy sie kodieren kann.</p>
+        <p>Videodateien auf deinem Handy, zum Beispiel MP4, MOV, MKV, WebM und 3GP, sofern dein Handy sie dekodieren kann. Wähle sie in der Android-Fotoauswahl oder teile sie aus einer anderen App, zum Beispiel deiner Galerie, mit VidPressor. Das Ergebnis ist immer eine MP4-Datei.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Kann die App MP3s oder Fotos komprimieren?</summary>
+        <p>Nein. VidPressor arbeitet nur mit Videos. Die App komprimiert keine Audiodateien wie MP3 und keine Fotos. Sie kann aber die Tonspur aus einem Video entfernen.</p>
       </details>
       <details class="faq-item">
         <summary>Kann ich die App während des Komprimierens schließen?</summary>
