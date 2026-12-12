@@ -174,7 +174,10 @@
        (in the shared two-column layout they would wrap 3 + 3 + 1). */
     .anydevice--wide { grid-template-columns: 1fr; gap: 32px; }
     .shot-row--seven { gap: 12px; justify-content: center; }
-    .shot-row--seven img { width: 140px; }
+    .shot-row--seven img { width: 126px; }
+    /* Landscape cockpit styles - second centered row under the portrait shots */
+    .shot-row--landscape { gap: 12px; justify-content: center; margin-top: 12px; }
+    .shot-row--landscape img { width: 300px; border-radius: 12px; }
 
     /* privacy */
     .privacy-wrap { max-width: 1200px; margin: 32px auto 96px; padding: 0 32px; }
@@ -550,8 +553,9 @@
     <div>
       <div class="eyebrow">Cockpit styles</div>
       <h2>Pick the cockpit that suits your ride.</h2>
-      <p>Seven looks to choose in Settings &gt; Cockpit: the default digital cockpit and six analog styles - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit and Outdoor. Same buttons and readings in every style.</p>
+      <p>Ten looks to choose in Settings &gt; Cockpit: the default digital cockpit, Data Graphs, six analog styles - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit and Outdoor - and two landscape styles. Same buttons and readings in every style.</p>
       <p>Needles move smoothly and sweep the full scale every time you open the Cockpit. Modern Minimalist, Dark Cockpit and Outdoor add a speed chart for the current trip, with the trip average as a dashed line.</p>
+      <p><strong>Data Graphs</strong> shows the speed above five live charts - power, current, voltage, speed and Wh/km - from 1 minute to 3 hours, with the last 3 hours saved in the app. A slider reads earlier values, a PAS tile shows the assist level, and one tap exports the recording to a CSV file. <strong>Landscape Classic</strong> (light or dark) and <strong>Landscape Analog</strong> are for holding the phone horizontally.</p>
     </div>
     <div class="shot-row shot-row--seven">
       <img src="img/01_Cockpit.jpg" alt="Default digital cockpit style">
@@ -561,6 +565,12 @@
       <img src="img/36_CockpitModernMinimalist.jpg" alt="Modern Minimalist cockpit style with the trip speed chart">
       <img src="img/37_CockpitDarkCockpit.jpg" alt="Dark Cockpit style with a chrome gauge and the trip speed chart">
       <img src="img/38_CockpitOutdoor.jpg" alt="Outdoor cockpit style with a forest background and the trip speed chart">
+      <img src="img/39_CockpitDataGraphs.jpg" alt="Data Graphs cockpit style with five live charts">
+    </div>
+    <div class="shot-row shot-row--landscape">
+      <img src="img/40_CockpitLandscapeClassic.jpg" alt="Landscape Classic cockpit style, dark">
+      <img src="img/41_CockpitLandscapeClassicLight.jpg" alt="Landscape Classic cockpit style, light">
+      <img src="img/42_CockpitLandscapeAnalog.jpg" alt="Landscape Analog cockpit style">
     </div>
   </section>
 

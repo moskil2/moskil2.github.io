@@ -174,7 +174,10 @@
        (in the shared two-column layout they would wrap 3 + 3 + 1). */
     .anydevice--wide { grid-template-columns: 1fr; gap: 32px; }
     .shot-row--seven { gap: 12px; justify-content: center; }
-    .shot-row--seven img { width: 140px; }
+    .shot-row--seven img { width: 126px; }
+    /* Landscape cockpit styles - second centered row under the portrait shots */
+    .shot-row--landscape { gap: 12px; justify-content: center; margin-top: 12px; }
+    .shot-row--landscape img { width: 300px; border-radius: 12px; }
 
     /* privacy */
     .privacy-wrap { max-width: 1200px; margin: 32px auto 96px; padding: 0 32px; }
@@ -550,8 +553,9 @@
     <div>
       <div class="eyebrow">Cockpitstiler</div>
       <h2>Velg cockpiten som passer turen din.</h2>
-      <p>Sju utseender å velge mellom i Innstillinger &gt; Cockpit: den digitale standardcockpiten og seks analoge stiler - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit og Outdoor. Samme knapper og verdier i alle stiler.</p>
+      <p>Ti utseender å velge mellom i Innstillinger &gt; Cockpit: den digitale standardcockpiten, Data Graphs, seks analoge stiler - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit og Outdoor - og to liggende stiler. Samme knapper og verdier i alle stiler.</p>
       <p>Viserne beveger seg jevnt og går over hele skalaen hver gang du åpner cockpiten. Modern Minimalist, Dark Cockpit og Outdoor har i tillegg et fartsdiagram for gjeldende tur, med tursnittet som stiplet linje.</p>
+      <p><strong>Data Graphs</strong> viser farten over fem direktegrafer - effekt, strøm, spenning, fart og Wh/km - fra 1 minutt til 3 timer, og de siste 3 timene lagres i appen. En glidebryter leser tidligere verdier, en PAS-rute viser assistnivået, og ett trykk eksporterer opptaket til en CSV-fil. <strong>Landscape Classic</strong> (lys eller mørk) og <strong>Landscape Analog</strong> er for telefonen holdt liggende.</p>
     </div>
     <div class="shot-row shot-row--seven">
       <img src="/eggspeed/img/01_Cockpit.jpg" alt="Digital standard-cockpitstil">
@@ -561,6 +565,12 @@
       <img src="/eggspeed/img/36_CockpitModernMinimalist.jpg" alt="Cockpitstilen Modern Minimalist med fartsdiagram for turen">
       <img src="/eggspeed/img/37_CockpitDarkCockpit.jpg" alt="Stilen Dark Cockpit med krommåler og fartsdiagram for turen">
       <img src="/eggspeed/img/38_CockpitOutdoor.jpg" alt="Cockpitstilen Outdoor med skogbakgrunn og fartsdiagram for turen">
+      <img src="/eggspeed/img/39_CockpitDataGraphs.jpg" alt="Cockpitstilen Data Graphs med fem direktegrafer">
+    </div>
+    <div class="shot-row shot-row--landscape">
+      <img src="/eggspeed/img/40_CockpitLandscapeClassic.jpg" alt="Cockpitstilen Landscape Classic, mørk">
+      <img src="/eggspeed/img/41_CockpitLandscapeClassicLight.jpg" alt="Cockpitstilen Landscape Classic, lys">
+      <img src="/eggspeed/img/42_CockpitLandscapeAnalog.jpg" alt="Cockpitstilen Landscape Analog">
     </div>
   </section>
 

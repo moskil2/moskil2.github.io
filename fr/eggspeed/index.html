@@ -174,7 +174,10 @@
        (in the shared two-column layout they would wrap 3 + 3 + 1). */
     .anydevice--wide { grid-template-columns: 1fr; gap: 32px; }
     .shot-row--seven { gap: 12px; justify-content: center; }
-    .shot-row--seven img { width: 140px; }
+    .shot-row--seven img { width: 126px; }
+    /* Landscape cockpit styles - second centered row under the portrait shots */
+    .shot-row--landscape { gap: 12px; justify-content: center; margin-top: 12px; }
+    .shot-row--landscape img { width: 300px; border-radius: 12px; }
 
     /* privacy */
     .privacy-wrap { max-width: 1200px; margin: 32px auto 96px; padding: 0 32px; }
@@ -550,8 +553,9 @@
     <div>
       <div class="eyebrow">Styles de cockpit</div>
       <h2>Choisissez le cockpit qui vous ressemble.</h2>
-      <p>Sept apparences au choix dans Réglages &gt; Cockpit : le cockpit numérique par défaut et six styles analogiques - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit et Outdoor. Mêmes boutons et mêmes valeurs dans chaque style.</p>
+      <p>Dix apparences au choix dans Réglages &gt; Cockpit : le cockpit numérique par défaut, Data Graphs, six styles analogiques - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit et Outdoor - et deux styles paysage. Mêmes boutons et mêmes valeurs dans chaque style.</p>
       <p>Les aiguilles bougent avec fluidité et balaient toute l'échelle à chaque ouverture du cockpit. Modern Minimalist, Dark Cockpit et Outdoor ajoutent un graphique de vitesse du trajet en cours, avec la moyenne du trajet en pointillés.</p>
+      <p><strong>Data Graphs</strong> affiche la vitesse au-dessus de cinq graphiques en direct - puissance, courant, tension, vitesse et Wh/km - de 1 minute à 3 heures, les 3 dernières heures restant enregistrées dans l'appli. Un curseur lit les valeurs passées, une case PAS montre le niveau d'assistance, et un appui exporte l'enregistrement en fichier CSV. <strong>Landscape Classic</strong> (clair ou sombre) et <strong>Landscape Analog</strong> sont faits pour tenir le téléphone à l'horizontale.</p>
     </div>
     <div class="shot-row shot-row--seven">
       <img src="/eggspeed/img/01_Cockpit.jpg" alt="Style de cockpit numérique par défaut">
@@ -561,6 +565,12 @@
       <img src="/eggspeed/img/36_CockpitModernMinimalist.jpg" alt="Style de cockpit Modern Minimalist avec le graphique de vitesse du trajet">
       <img src="/eggspeed/img/37_CockpitDarkCockpit.jpg" alt="Style Dark Cockpit avec cadran chromé et graphique de vitesse du trajet">
       <img src="/eggspeed/img/38_CockpitOutdoor.jpg" alt="Style de cockpit Outdoor avec fond de forêt et graphique de vitesse du trajet">
+      <img src="/eggspeed/img/39_CockpitDataGraphs.jpg" alt="Style de cockpit Data Graphs avec cinq graphiques en direct">
+    </div>
+    <div class="shot-row shot-row--landscape">
+      <img src="/eggspeed/img/40_CockpitLandscapeClassic.jpg" alt="Style de cockpit Landscape Classic, sombre">
+      <img src="/eggspeed/img/41_CockpitLandscapeClassicLight.jpg" alt="Style de cockpit Landscape Classic, clair">
+      <img src="/eggspeed/img/42_CockpitLandscapeAnalog.jpg" alt="Style de cockpit Landscape Analog">
     </div>
   </section>
 

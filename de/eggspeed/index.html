@@ -174,7 +174,10 @@
        (in the shared two-column layout they would wrap 3 + 3 + 1). */
     .anydevice--wide { grid-template-columns: 1fr; gap: 32px; }
     .shot-row--seven { gap: 12px; justify-content: center; }
-    .shot-row--seven img { width: 140px; }
+    .shot-row--seven img { width: 126px; }
+    /* Landscape cockpit styles - second centered row under the portrait shots */
+    .shot-row--landscape { gap: 12px; justify-content: center; margin-top: 12px; }
+    .shot-row--landscape img { width: 300px; border-radius: 12px; }
 
     /* privacy */
     .privacy-wrap { max-width: 1200px; margin: 32px auto 96px; padding: 0 32px; }
@@ -550,8 +553,9 @@
     <div>
       <div class="eyebrow">Cockpit-Stile</div>
       <h2>Wähle das Cockpit, das zu deiner Fahrt passt.</h2>
-      <p>Sieben Ansichten zur Wahl unter Einstellungen &gt; Cockpit: das digitale Standard-Cockpit und sechs analoge Stile - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit und Outdoor. Gleiche Tasten und Werte in jedem Stil.</p>
+      <p>Zehn Ansichten zur Wahl unter Einstellungen &gt; Cockpit: das digitale Standard-Cockpit, Data Graphs, sechs analoge Stile - Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit und Outdoor - und zwei Querformat-Stile. Gleiche Tasten und Werte in jedem Stil.</p>
       <p>Die Zeiger bewegen sich flüssig und fahren bei jedem Öffnen des Cockpits einmal die ganze Skala ab. Modern Minimalist, Dark Cockpit und Outdoor zeigen zusätzlich ein Geschwindigkeitsdiagramm der aktuellen Fahrt, mit dem Fahrtdurchschnitt als gestrichelter Linie.</p>
+      <p><strong>Data Graphs</strong> zeigt die Geschwindigkeit über fünf Live-Diagrammen - Leistung, Strom, Spannung, Geschwindigkeit und Wh/km - von 1 Minute bis 3 Stunden; die letzten 3 Stunden bleiben in der App gespeichert. Ein Schieberegler zeigt frühere Werte, eine PAS-Kachel die Unterstützungsstufe, und ein Tipp exportiert die Aufzeichnung als CSV-Datei. <strong>Landscape Classic</strong> (hell oder dunkel) und <strong>Landscape Analog</strong> sind für das quer gehaltene Handy.</p>
     </div>
     <div class="shot-row shot-row--seven">
       <img src="/eggspeed/img/01_Cockpit.jpg" alt="Digitaler Standard-Cockpit-Stil">
@@ -561,6 +565,12 @@
       <img src="/eggspeed/img/36_CockpitModernMinimalist.jpg" alt="Cockpit-Stil Modern Minimalist mit dem Geschwindigkeitsdiagramm der Fahrt">
       <img src="/eggspeed/img/37_CockpitDarkCockpit.jpg" alt="Cockpit-Stil Dark Cockpit mit Chrom-Instrument und dem Geschwindigkeitsdiagramm der Fahrt">
       <img src="/eggspeed/img/38_CockpitOutdoor.jpg" alt="Cockpit-Stil Outdoor mit Waldhintergrund und dem Geschwindigkeitsdiagramm der Fahrt">
+      <img src="/eggspeed/img/39_CockpitDataGraphs.jpg" alt="Cockpit-Stil Data Graphs mit fünf Live-Diagrammen">
+    </div>
+    <div class="shot-row shot-row--landscape">
+      <img src="/eggspeed/img/40_CockpitLandscapeClassic.jpg" alt="Cockpit-Stil Landscape Classic, dunkel">
+      <img src="/eggspeed/img/41_CockpitLandscapeClassicLight.jpg" alt="Cockpit-Stil Landscape Classic, hell">
+      <img src="/eggspeed/img/42_CockpitLandscapeAnalog.jpg" alt="Cockpit-Stil Landscape Analog">
     </div>
   </section>
 
