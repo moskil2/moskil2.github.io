@@ -260,7 +260,7 @@
       <p class="lede">Custom firmware that replaces the stock SW102 firmware entirely - a redesigned cockpit, a full settings menu, and Bluetooth OTA updates, built from scratch for Bafang mid-drive controllers (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), with original Bafang firmware or the open source BBS-FW.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">View on GitHub &rarr;</a>
-        <span class="badge-warn">v0.3.1</span>
+        <span class="badge-warn">v0.3.5</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -364,7 +364,7 @@
         <li>Trip distance with one decimal, counted exactly at any speed, plus odometer and an estimated range based on your own riding history</li>
         <li>Average and current energy consumption (Wh/km or Wh/mile)</li>
         <li>Data screen: trip distance, average and top speed, total and moving time, maximum current and power, consumption, energy used - remembered after power-off and cleared only by Trip reset</li>
-        <li>An assist level change shows the new level big in the middle, with "PAS" underneath, for 3 seconds - always on the data screen, and on the other two layouts when "PAS Popup" is on</li>
+        <li>An assist level change shows the new level big in the middle, with "PAS" underneath, for 1.5 seconds - always on the data screen, and on the other two layouts when "PAS Popup" is on</li>
         <li>STREET/RACE (original Bafang firmware): a second, independent assist-level table kept on the display. Hold UP + DOWN for 3 seconds to switch; the active profile (S or R) shows in the top bar.</li>
         <li>With BBS-FW, hold UP + DOWN for 3 seconds to switch Standard/Sport - it works like the SPORT button</li>
         <li>Trip, odometer and statistics are saved every minute while riding and 30 seconds after stopping - switching the battery off does not lose your ride</li>
@@ -386,13 +386,14 @@
         <li>Current and voltage calibration for shunt-modded controllers or an off-reading voltage divider</li>
         <li>Odometer correction, trip reset, and full factory reset</li>
         <li>Battery percentage mode (Standard or Precise) with configurable min/max pack voltage</li>
-        <li>Cockpit layout options - assist-level layout, indicator style, separators, turning the whole display upside down (remembered after power-off), and showing power in watts or amps</li>
+        <li>Cockpit layout options - assist-level layout, number of assist levels (3, 5 or 9), indicator style, separators, turning the whole display upside down (remembered after power-off), and showing power in watts or amps</li>
         <li>Controller - original Bafang firmware (OEM) or BBS-FW</li>
         <li>Assist Level Programming - program the controller from the display (see below)</li>
         <li>Statistics - ODO, average speed and efficiency, energy used, run time, maximum power and current over the display's lifetime</li>
         <li>Trip History - the last 10 trips with their riding time; open a trip to see its values or delete it</li>
         <li>Active Errors - the controller's current error code with a short description</li>
         <li>Logbook - why the display switched itself off (automatic power off or a firmware fault); entries can be cleared</li>
+        <li>SERVICE - one 4-digit password: to open SERVICE, at switch-on (protects the bike from unauthorized use) and for Assist Level Programming, which can also be hidden from the menu</li>
         <li>Screen test, and info: firmware version, hardware and the selected controller</li>
       </ul>
     </div>

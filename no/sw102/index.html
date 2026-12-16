@@ -260,7 +260,7 @@
       <p class="lede">Egen fastvare som erstatter den originale SW102-fastvaren fullstendig - en ny cockpit, en full innstillingsmeny og Bluetooth OTA-oppdateringer, bygd fra bunnen av for Bafang-kontrollere for midtmotor (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), med original Bafang-fastvare eller BBS-FW med åpen kildekode.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Se på GitHub &rarr;</a>
-        <span class="badge-warn">v0.3.1</span>
+        <span class="badge-warn">v0.3.5</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -364,7 +364,7 @@
         <li>Turdistanse med én desimal, telt nøyaktig ved alle farter, pluss kilometerteller og en beregnet rekkevidde basert på din egen kjørehistorikk</li>
         <li>Gjennomsnittlig og nåværende energiforbruk (Wh/km eller Wh/mile)</li>
         <li>Dataskjerm: turdistanse, snitt- og toppfart, total tid og kjøretid, maks strøm og effekt, forbruk, brukt energi - huskes etter avslåing og slettes bare ved Trip-nullstilling</li>
-        <li>Et bytte av assistnivå viser det nye nivået stort midt på skjermen, med "PAS" under, i 3 sekunder - alltid på dataskjermen, og på de to andre oppsettene når "PAS Popup" er slått på</li>
+        <li>Et bytte av assistnivå viser det nye nivået stort midt på skjermen, med "PAS" under, i 1,5 sekunder - alltid på dataskjermen, og på de to andre oppsettene når "PAS Popup" er slått på</li>
         <li>STREET/RACE (original Bafang-fastvare): en andre, uavhengig tabell med assistnivåer, lagret på displayet. Hold UP + DOWN i 3 sekunder for å bytte; den aktive profilen (S eller R) vises i topplinjen.</li>
         <li>Med BBS-FW holder du UP + DOWN i 3 sekunder for å bytte mellom Standard og Sport - det fungerer som SPORT-knappen</li>
         <li>Tur, kilometerteller og statistikk lagres hvert minutt under kjøring og 30 sekunder etter at du stopper - å slå av batteriet gjør ikke at turen går tapt</li>
@@ -386,13 +386,14 @@
         <li>Kalibrering av strøm og spenning for kontrollere med shunt-modifikasjon eller en spenningsdeler som måler feil</li>
         <li>Korrigering av kilometerteller, Trip-nullstilling og full fabrikktilbakestilling</li>
         <li>Modus for batteriprosent (Standard eller Presis) med justerbar min./maks. pakkespenning</li>
-        <li>Oppsettvalg for cockpit - oppsett for assistnivå, visningsstil, skillelinjer, å snu hele displayet opp ned (huskes etter avslåing) og visning av effekt i watt eller ampere</li>
+        <li>Oppsettvalg for cockpit - oppsett for assistnivå, antall assistnivåer (3, 5 eller 9), visningsstil, skillelinjer, å snu hele displayet opp ned (huskes etter avslåing) og visning av effekt i watt eller ampere</li>
         <li>Controller - original Bafang-fastvare (OEM) eller BBS-FW</li>
         <li>Programmering av assistnivåer - programmer kontrolleren rett fra displayet (se nedenfor)</li>
         <li>Statistikk - kilometerteller, snittfart og snittforbruk, brukt energi, driftstid, maksimal effekt og strøm over hele displayets levetid</li>
         <li>Trip History - de 10 siste turene med kjøretid; åpne en tur for å se verdiene eller slette den</li>
         <li>Active Errors - kontrollerens gjeldende feilkode med en kort beskrivelse</li>
         <li>Logbook - hvorfor displayet slo seg av selv (automatisk avslåing eller fastvarefeil); oppføringene kan slettes</li>
+        <li>SERVICE - ett 4-sifret passord: for å åpne SERVICE, ved påslåing (beskytter sykkelen mot uautorisert bruk) og for Assist Level Programming, som også kan skjules i menyen</li>
         <li>Skjermtest og info: fastvareversjon, maskinvare og valgt kontroller</li>
       </ul>
     </div>

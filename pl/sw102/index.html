@@ -260,7 +260,7 @@
       <p class="lede">Własny firmware, który całkowicie zastępuje fabryczny firmware SW102 - nowy kokpit, pełne menu ustawień i aktualizacje przez Bluetooth (OTA), napisany od zera dla sterowników silników centralnych Bafang (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), z oryginalnym firmware Bafang albo otwartym BBS-FW.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Zobacz na GitHubie &rarr;</a>
-        <span class="badge-warn">v0.3.1</span>
+        <span class="badge-warn">v0.3.5</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -364,7 +364,7 @@
         <li>Dystans trasy z jednym miejscem po przecinku, liczony dokładnie przy każdej prędkości, oraz licznik całkowity i szacowany zasięg na podstawie Twojej historii jazdy</li>
         <li>Średnie i bieżące zużycie energii (Wh/km albo Wh/milę)</li>
         <li>Ekran danych: dystans trasy, średnia i maksymalna prędkość, czas całkowity i czas jazdy, maksymalny prąd i moc, zużycie, zużyta energia - zapamiętywane po wyłączeniu i kasowane tylko przez reset trasy</li>
-        <li>Zmiana poziomu wspomagania pokazuje nowy poziom dużą cyfrą na środku, z napisem "PAS" pod spodem, przez 3 sekundy - zawsze na ekranie danych, a na dwóch pozostałych układach, gdy włączone jest "PAS Popup"</li>
+        <li>Zmiana poziomu wspomagania pokazuje nowy poziom dużą cyfrą na środku, z napisem "PAS" pod spodem, przez 1,5 sekundy - zawsze na ekranie danych, a na dwóch pozostałych układach, gdy włączone jest "PAS Popup"</li>
         <li>STREET/RACE (oryginalny firmware Bafang): druga, niezależna tabela poziomów wspomagania, przechowywana w wyświetlaczu. Przytrzymaj UP + DOWN przez 3 sekundy, żeby przełączyć; aktywny profil (S lub R) widać na górnym pasku.</li>
         <li>Z BBS-FW przytrzymaj UP + DOWN przez 3 sekundy, żeby przełączyć Standard/Sport - działa to jak przycisk SPORT</li>
         <li>Trip, przebieg i statystyki są zapisywane co minutę w czasie jazdy i 30 sekund po zatrzymaniu - wyłączenie baterii nie kasuje przejazdu</li>
@@ -386,13 +386,14 @@
         <li>Kalibracja prądu i napięcia dla sterowników z modyfikacją bocznika albo źle mierzącego dzielnika napięcia</li>
         <li>Korekta licznika całkowitego, reset trasy i pełny reset do ustawień fabrycznych</li>
         <li>Tryb procentu baterii (Standard albo Precyzyjny) z ustawianym minimalnym/maksymalnym napięciem pakietu</li>
-        <li>Opcje układu kokpitu - układ poziomu wspomagania, styl wskaźnika, linie oddzielające, obrót całego wyświetlacza o 180 stopni (zapamiętywany po wyłączeniu) oraz wyświetlanie mocy w watach albo amperach</li>
+        <li>Opcje układu kokpitu - układ poziomu wspomagania, liczba poziomów wspomagania (3, 5 albo 9), styl wskaźnika, linie oddzielające, obrót całego wyświetlacza o 180 stopni (zapamiętywany po wyłączeniu) oraz wyświetlanie mocy w watach albo amperach</li>
         <li>Controller - oryginalny firmware Bafang (OEM) albo BBS-FW</li>
         <li>Programowanie poziomów wspomagania - programowanie sterownika prosto z wyświetlacza (patrz niżej)</li>
         <li>Statystyki - przebieg, średnia prędkość i średnie zużycie, zużyta energia, czas pracy, maksymalna moc i prąd przez cały czas życia wyświetlacza</li>
         <li>Trip History - ostatnie 10 tripów z czasem jazdy; otwórz trip, żeby zobaczyć jego wartości albo go usunąć</li>
         <li>Active Errors - aktualny kod błędu sterownika z krótkim opisem</li>
         <li>Logbook - dlaczego wyświetlacz sam się wyłączył (automatyczne wyłączenie albo błąd firmware); wpisy można wyczyścić</li>
+        <li>SERVICE - jedno 4-cyfrowe hasło: do otwarcia SERVICE, przy włączaniu (chroni rower przed użyciem przez osoby niepowołane) i do Assist Level Programming, które można też ukryć w menu</li>
         <li>Test ekranu i informacje: wersja firmware, sprzęt i wybrany sterownik</li>
       </ul>
     </div>

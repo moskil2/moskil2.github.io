@@ -260,7 +260,7 @@
       <p class="lede">Un firmware personnalisé qui remplace entièrement celui d'origine du SW102 - un cockpit repensé, un menu de réglages complet et des mises à jour Bluetooth OTA, conçu de zéro pour les contrôleurs de moteurs pédaliers Bafang (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), avec le firmware Bafang d'origine ou le firmware open source BBS-FW.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Voir sur GitHub &rarr;</a>
-        <span class="badge-warn">v0.3.1</span>
+        <span class="badge-warn">v0.3.5</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -364,7 +364,7 @@
         <li>Distance du trajet avec une décimale, comptée exactement à toute vitesse, plus le compteur total et une autonomie estimée d'après votre historique de conduite</li>
         <li>Consommation d'énergie moyenne et actuelle (Wh/km ou Wh/mile)</li>
         <li>Écran de données : distance du trajet, vitesse moyenne et maximale, temps total et en mouvement, courant et puissance maximum, consommation, énergie utilisée - conservés après l'extinction et effacés uniquement par la remise à zéro du trajet</li>
-        <li>Un changement de niveau d'assistance affiche le nouveau niveau en grand au centre, avec "PAS" en dessous, pendant 3 secondes - toujours sur l'écran de données, et sur les deux autres dispositions lorsque "PAS Popup" est activé</li>
+        <li>Un changement de niveau d'assistance affiche le nouveau niveau en grand au centre, avec "PAS" en dessous, pendant 1,5 seconde - toujours sur l'écran de données, et sur les deux autres dispositions lorsque "PAS Popup" est activé</li>
         <li>STREET/RACE (firmware Bafang d'origine) : une seconde table indépendante de niveaux d'assistance, conservée sur l'écran. Maintenez UP + DOWN pendant 3 secondes pour changer ; le profil actif (S ou R) s'affiche dans la barre supérieure.</li>
         <li>Avec BBS-FW, maintenez UP + DOWN pendant 3 secondes pour passer de Standard à Sport - cela fonctionne comme le bouton SPORT</li>
         <li>Le trajet, le compteur kilométrique et les statistiques sont enregistrés chaque minute pendant la conduite et 30 secondes après l'arrêt - couper la batterie ne fait pas perdre votre sortie</li>
@@ -386,13 +386,14 @@
         <li>Étalonnage du courant et de la tension pour les contrôleurs à shunt modifié ou un pont diviseur qui mesure mal</li>
         <li>Correction du compteur total, remise à zéro du trajet et réinitialisation complète</li>
         <li>Mode du pourcentage de batterie (Standard ou Précis) avec tension minimale/maximale de la batterie réglable</li>
-        <li>Options d'affichage du cockpit - disposition du niveau d'assistance, style d'indicateur, séparateurs, retournement complet de l'écran (conservé après l'extinction) et affichage de la puissance en watts ou en ampères</li>
+        <li>Options d'affichage du cockpit - disposition du niveau d'assistance, nombre de niveaux d'assistance (3, 5 ou 9), style d'indicateur, séparateurs, retournement complet de l'écran (conservé après l'extinction) et affichage de la puissance en watts ou en ampères</li>
         <li>Controller - firmware Bafang d'origine (OEM) ou BBS-FW</li>
         <li>Programmation des niveaux d'assistance - programmer le contrôleur directement depuis l'écran (voir plus bas)</li>
         <li>Statistiques - compteur kilométrique, vitesse et consommation moyennes, énergie utilisée, temps de fonctionnement, puissance et courant maximum sur toute la durée de vie de l'écran</li>
         <li>Trip History - les 10 derniers trajets avec leur durée de conduite ; ouvrez un trajet pour voir ses valeurs ou le supprimer</li>
         <li>Active Errors - le code d'erreur actuel du contrôleur avec une courte description</li>
         <li>Logbook - pourquoi l'écran s'est éteint de lui-même (arrêt automatique ou défaut du firmware) ; les entrées peuvent être effacées</li>
+        <li>SERVICE - un mot de passe à 4 chiffres : pour ouvrir SERVICE, à la mise en marche (protège le vélo contre une utilisation non autorisée) et pour Assist Level Programming, qui peut aussi être masqué dans le menu</li>
         <li>Test de l'écran et infos : version du firmware, matériel et contrôleur choisi</li>
       </ul>
     </div>

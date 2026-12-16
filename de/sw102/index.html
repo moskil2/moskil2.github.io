@@ -260,7 +260,7 @@
       <p class="lede">Eigene Firmware, die die originale SW102-Firmware vollständig ersetzt - ein neu gestaltetes Cockpit, ein vollständiges Einstellungsmenü und Bluetooth-OTA-Updates, von Grund auf gebaut für Bafang-Mittelmotor-Controller (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), mit originaler Bafang-Firmware oder der Open-Source-Firmware BBS-FW.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Auf GitHub ansehen &rarr;</a>
-        <span class="badge-warn">v0.3.1</span>
+        <span class="badge-warn">v0.3.5</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -364,7 +364,7 @@
         <li>Fahrtstrecke mit einer Nachkommastelle, bei jeder Geschwindigkeit genau gezählt, dazu Kilometerzähler und eine geschätzte Reichweite aus deinen bisherigen Fahrten</li>
         <li>Durchschnittlicher und aktueller Energieverbrauch (Wh/km oder Wh/Meile)</li>
         <li>Datenbildschirm: Fahrtstrecke, Durchschnitts- und Höchstgeschwindigkeit, Gesamt- und Fahrzeit, maximaler Strom und maximale Leistung, Verbrauch, verbrauchte Energie - bleibt nach dem Ausschalten erhalten und wird nur durch Trip-Reset gelöscht</li>
-        <li>Ein Wechsel der Unterstützungsstufe zeigt die neue Stufe groß in der Mitte, darunter "PAS", für 3 Sekunden - auf dem Datenbildschirm immer, auf den beiden anderen Layouts, wenn "PAS Popup" eingeschaltet ist</li>
+        <li>Ein Wechsel der Unterstützungsstufe zeigt die neue Stufe groß in der Mitte, darunter "PAS", für 1,5 Sekunden - auf dem Datenbildschirm immer, auf den beiden anderen Layouts, wenn "PAS Popup" eingeschaltet ist</li>
         <li>STREET/RACE (originale Bafang-Firmware): eine zweite, unabhängige Tabelle der Unterstützungsstufen, auf dem Display gespeichert. UP + DOWN 3 Sekunden halten zum Umschalten; das aktive Profil (S oder R) steht in der oberen Leiste.</li>
         <li>Mit BBS-FW UP + DOWN 3 Sekunden halten, um zwischen Standard und Sport umzuschalten - das funktioniert wie die SPORT-Taste</li>
         <li>Trip, Kilometerstand und Statistiken werden während der Fahrt jede Minute und 30 Sekunden nach dem Anhalten gespeichert - wird der Akku ausgeschaltet, geht die Fahrt nicht verloren</li>
@@ -386,13 +386,14 @@
         <li>Strom- und Spannungskalibrierung für Controller mit Shunt-Mod oder einen falsch messenden Spannungsteiler</li>
         <li>Korrektur des Kilometerzählers, Trip-Reset und vollständiger Werksreset</li>
         <li>Modus für den Akkustand (Standard oder Präzise) mit einstellbarer minimaler/maximaler Akkuspannung</li>
-        <li>Layout-Optionen für das Cockpit - Layout der Unterstützungsstufe, Anzeigestil, Trennlinien, Drehen des ganzen Displays um 180 Grad (bleibt nach dem Ausschalten erhalten) und Anzeige der Leistung in Watt oder Ampere</li>
+        <li>Layout-Optionen für das Cockpit - Layout der Unterstützungsstufe, Anzahl der Unterstützungsstufen (3, 5 oder 9), Anzeigestil, Trennlinien, Drehen des ganzen Displays um 180 Grad (bleibt nach dem Ausschalten erhalten) und Anzeige der Leistung in Watt oder Ampere</li>
         <li>Controller - originale Bafang-Firmware (OEM) oder BBS-FW</li>
         <li>Programmierung der Unterstützungsstufen - den Controller direkt am Display programmieren (siehe unten)</li>
         <li>Statistiken - Kilometerstand, Durchschnittsgeschwindigkeit und Durchschnittsverbrauch, verbrauchte Energie, Laufzeit, maximale Leistung und maximaler Strom über die gesamte Lebensdauer des Displays</li>
         <li>Trip History - die letzten 10 Fahrten mit ihrer Fahrzeit; eine Fahrt öffnen, um ihre Werte zu sehen oder sie zu löschen</li>
         <li>Active Errors - der aktuelle Fehlercode des Controllers mit einer kurzen Beschreibung</li>
         <li>Logbook - warum sich das Display selbst ausgeschaltet hat (automatische Abschaltung oder Firmware-Fehler); die Einträge lassen sich löschen</li>
+        <li>SERVICE - ein 4-stelliges Passwort: zum Öffnen von SERVICE, beim Einschalten (schützt das Rad vor unbefugter Nutzung) und für Assist Level Programming, das sich auch im Menü ausblenden lässt</li>
         <li>Bildschirmtest und Infos: Firmware-Version, Hardware und gewählter Controller</li>
       </ul>
     </div>
