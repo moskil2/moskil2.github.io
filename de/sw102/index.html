@@ -260,7 +260,7 @@
       <p class="lede">Eigene Firmware, die die originale SW102-Firmware vollständig ersetzt - ein neu gestaltetes Cockpit, ein vollständiges Einstellungsmenü und Bluetooth-OTA-Updates, von Grund auf gebaut für Bafang-Mittelmotor-Controller (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), mit originaler Bafang-Firmware oder der Open-Source-Firmware BBS-FW.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Auf GitHub ansehen &rarr;</a>
-        <span class="badge-warn">v0.3.5</span>
+        <span class="badge-warn">v0.3.9</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -358,20 +358,43 @@
       <h2>Alles, was ein Werksdisplay zeigt - neu gestaltet.</h2>
       <ul>
         <li>Akkuspannung und -prozent (Standard oder Präzise - lokal aus der gemessenen Spannung berechnet)</li>
-        <li>Geschwindigkeit in großen Ziffern - drei Layouts, mit kurzem Druck auf M durchgeschaltet: Standard, ganzzahlige Geschwindigkeit noch größer und ein Datenbildschirm</li>
-        <li>Motorleistung in Watt oder Akkustrom in Ampere - im Menü wählbar</li>
+        <li>Geschwindigkeit in großen Ziffern - vier Layouts, mit kurzem Druck auf M durchgeschaltet: Standard, ganzzahlige Geschwindigkeit noch größer, hoher Kontrast (Geschwindigkeit, Leistung und Unterstützungsstufe groß, größere Symbole) und ein Datenbildschirm</li>
+        <li>Motorleistung in Watt oder Akkustrom in Ampere - im Menü wählbar; mit "Smooth Power At Display" ändert sich der Wert in kleineren Schritten</li>
         <li>Unterstützungsstufe - zwei wählbare Layouts, mit Balken- oder Pfeilanzeige, dazu Statussymbole für Licht, Bluetooth und Bremse</li>
         <li>Fahrtstrecke mit einer Nachkommastelle, bei jeder Geschwindigkeit genau gezählt, dazu Kilometerzähler und eine geschätzte Reichweite aus deinen bisherigen Fahrten</li>
         <li>Durchschnittlicher und aktueller Energieverbrauch (Wh/km oder Wh/Meile)</li>
         <li>Datenbildschirm: Fahrtstrecke, Durchschnitts- und Höchstgeschwindigkeit, Gesamt- und Fahrzeit, maximaler Strom und maximale Leistung, Verbrauch, verbrauchte Energie - bleibt nach dem Ausschalten erhalten und wird nur durch Trip-Reset gelöscht</li>
-        <li>Ein Wechsel der Unterstützungsstufe zeigt die neue Stufe groß in der Mitte, darunter "PAS", für 1,5 Sekunden - auf dem Datenbildschirm immer, auf den beiden anderen Layouts, wenn "PAS Popup" eingeschaltet ist</li>
+        <li>Ein Wechsel der Unterstützungsstufe zeigt die neue Stufe groß in der Mitte, darunter "PAS" - auf dem Datenbildschirm immer, auf den drei anderen Layouts, wenn "PAS Popup" eingeschaltet ist (Standard). Die Dauer ist von 0,25 bis 2 Sekunden einstellbar</li>
         <li>STREET/RACE (originale Bafang-Firmware): eine zweite, unabhängige Tabelle der Unterstützungsstufen, auf dem Display gespeichert. UP + DOWN 3 Sekunden halten zum Umschalten; das aktive Profil (S oder R) steht in der oberen Leiste.</li>
+        <li>NORMAL/SPORT (originale Bafang-Firmware): schaltet zwischen zwei Bereichen der Unterstützungsstufen des Controllers um, mit je 3 oder 5 Stufen - in den Controller wird nichts geschrieben. UP + DOWN 3 Sekunden halten zum Umschalten; N oder S steht in der oberen Leiste.</li>
         <li>Mit BBS-FW UP + DOWN 3 Sekunden halten, um zwischen Standard und Sport umzuschalten - das funktioniert wie die SPORT-Taste</li>
         <li>Trip, Kilometerstand und Statistiken werden während der Fahrt jede Minute und 30 Sekunden nach dem Anhalten gespeichert - wird der Akku ausgeschaltet, geht die Fahrt nicht verloren</li>
       </ul>
     </div>
     <div class="shot-card" style="margin: 0;">
       <img src="/sw102/img/cockpit_a.jpg" alt="Nahaufnahme des SW102-Cockpits" class="zoomable">
+    </div>
+  </section>
+
+  <!-- FOUR COCKPITS -->
+  <section class="wrap" style="padding-top:0; padding-bottom:96px;">
+    <div class="shots">
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_1.png" alt="SW102 Cockpit 1 - Standard" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 1 - Standard</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_2.png" alt="SW102 Cockpit 2 - große Geschwindigkeit" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 2 - große Geschwindigkeit</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_3.png" alt="SW102 Cockpit 3 - hoher Kontrast" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 3 - hoher Kontrast</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_4.png" alt="SW102 Cockpit 4 - Datenbildschirm" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 4 - Datenbildschirm</p>
+      </div>
     </div>
   </section>
 
@@ -390,10 +413,11 @@
         <li>Controller - originale Bafang-Firmware (OEM) oder BBS-FW</li>
         <li>Programmierung der Unterstützungsstufen - den Controller direkt am Display programmieren (siehe unten)</li>
         <li>Statistiken - Kilometerstand, Durchschnittsgeschwindigkeit und Durchschnittsverbrauch, verbrauchte Energie, Laufzeit, maximale Leistung und maximaler Strom über die gesamte Lebensdauer des Displays</li>
-        <li>Trip History - die letzten 10 Fahrten mit ihrer Fahrzeit; eine Fahrt öffnen, um ihre Werte zu sehen oder sie zu löschen</li>
+        <li>Trip History - die letzten 50 Fahrten mit ihrer Fahrzeit; eine Fahrt öffnen, um ihre Werte zu sehen oder sie zu löschen</li>
         <li>Active Errors - der aktuelle Fehlercode des Controllers mit einer kurzen Beschreibung</li>
         <li>Logbook - warum sich das Display selbst ausgeschaltet hat (automatische Abschaltung oder Firmware-Fehler); die Einträge lassen sich löschen</li>
         <li>SERVICE - ein 4-stelliges Passwort: zum Öffnen von SERVICE, beim Einschalten (schützt das Rad vor unbefugter Nutzung) und für Assist Level Programming, das sich auch im Menü ausblenden lässt</li>
+        <li>Power ON in STREET/NORMAL - das Display startet immer in STREET oder NORMAL</li>
         <li>Bildschirmtest und Infos: Firmware-Version, Hardware und gewählter Controller</li>
       </ul>
     </div>

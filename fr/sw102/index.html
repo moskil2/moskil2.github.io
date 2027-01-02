@@ -260,7 +260,7 @@
       <p class="lede">Un firmware personnalisé qui remplace entièrement celui d'origine du SW102 - un cockpit repensé, un menu de réglages complet et des mises à jour Bluetooth OTA, conçu de zéro pour les contrôleurs de moteurs pédaliers Bafang (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), avec le firmware Bafang d'origine ou le firmware open source BBS-FW.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Voir sur GitHub &rarr;</a>
-        <span class="badge-warn">v0.3.5</span>
+        <span class="badge-warn">v0.3.9</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -358,20 +358,43 @@
       <h2>Tout ce qu'affiche un écran d'origine - repensé.</h2>
       <ul>
         <li>Tension et pourcentage de la batterie (Standard, ou Précis - calculé localement à partir de la tension mesurée)</li>
-        <li>Vitesse en grands chiffres - trois dispositions, à faire défiler par un appui court sur M : standard, vitesse en nombre entier encore plus grande, et un écran de données</li>
-        <li>Puissance du moteur en watts, ou courant de la batterie en ampères - au choix dans le menu</li>
+        <li>Vitesse en grands chiffres - quatre dispositions, à faire défiler par un appui court sur M : standard, vitesse en nombre entier encore plus grande, contraste élevé (vitesse, puissance et niveau d'assistance en grand, icônes plus grandes), et un écran de données</li>
+        <li>Puissance du moteur en watts, ou courant de la batterie en ampères - au choix dans le menu ; avec "Smooth Power At Display", la valeur change par paliers plus petits</li>
         <li>Niveau d'assistance - deux dispositions au choix, avec indicateur en barres ou en flèches, plus des icônes d'état pour l'éclairage, le Bluetooth et le frein</li>
         <li>Distance du trajet avec une décimale, comptée exactement à toute vitesse, plus le compteur total et une autonomie estimée d'après votre historique de conduite</li>
         <li>Consommation d'énergie moyenne et actuelle (Wh/km ou Wh/mile)</li>
         <li>Écran de données : distance du trajet, vitesse moyenne et maximale, temps total et en mouvement, courant et puissance maximum, consommation, énergie utilisée - conservés après l'extinction et effacés uniquement par la remise à zéro du trajet</li>
-        <li>Un changement de niveau d'assistance affiche le nouveau niveau en grand au centre, avec "PAS" en dessous, pendant 1,5 seconde - toujours sur l'écran de données, et sur les deux autres dispositions lorsque "PAS Popup" est activé</li>
+        <li>Un changement de niveau d'assistance affiche le nouveau niveau en grand au centre, avec "PAS" en dessous - toujours sur l'écran de données, et sur les trois autres dispositions lorsque "PAS Popup" est activé (par défaut). La durée se règle de 0,25 à 2 secondes</li>
         <li>STREET/RACE (firmware Bafang d'origine) : une seconde table indépendante de niveaux d'assistance, conservée sur l'écran. Maintenez UP + DOWN pendant 3 secondes pour changer ; le profil actif (S ou R) s'affiche dans la barre supérieure.</li>
+        <li>NORMAL/SPORT (firmware Bafang d'origine) : bascule entre deux plages des niveaux d'assistance du contrôleur, avec 3 ou 5 niveaux chacune - rien n'est écrit dans le contrôleur. Maintenez UP + DOWN pendant 3 secondes pour changer ; N ou S s'affiche dans la barre supérieure.</li>
         <li>Avec BBS-FW, maintenez UP + DOWN pendant 3 secondes pour passer de Standard à Sport - cela fonctionne comme le bouton SPORT</li>
         <li>Le trajet, le compteur kilométrique et les statistiques sont enregistrés chaque minute pendant la conduite et 30 secondes après l'arrêt - couper la batterie ne fait pas perdre votre sortie</li>
       </ul>
     </div>
     <div class="shot-card" style="margin: 0;">
       <img src="/sw102/img/cockpit_a.jpg" alt="Gros plan sur le cockpit du SW102" class="zoomable">
+    </div>
+  </section>
+
+  <!-- FOUR COCKPITS -->
+  <section class="wrap" style="padding-top:0; padding-bottom:96px;">
+    <div class="shots">
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_1.png" alt="SW102 Cockpit 1 - standard" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 1 - standard</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_2.png" alt="SW102 Cockpit 2 - vitesse en grand" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 2 - vitesse en grand</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_3.png" alt="SW102 Cockpit 3 - contraste élevé" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 3 - contraste élevé</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_4.png" alt="SW102 Cockpit 4 - écran de données" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 4 - écran de données</p>
+      </div>
     </div>
   </section>
 
@@ -390,10 +413,11 @@
         <li>Controller - firmware Bafang d'origine (OEM) ou BBS-FW</li>
         <li>Programmation des niveaux d'assistance - programmer le contrôleur directement depuis l'écran (voir plus bas)</li>
         <li>Statistiques - compteur kilométrique, vitesse et consommation moyennes, énergie utilisée, temps de fonctionnement, puissance et courant maximum sur toute la durée de vie de l'écran</li>
-        <li>Trip History - les 10 derniers trajets avec leur durée de conduite ; ouvrez un trajet pour voir ses valeurs ou le supprimer</li>
+        <li>Trip History - les 50 derniers trajets avec leur durée de conduite ; ouvrez un trajet pour voir ses valeurs ou le supprimer</li>
         <li>Active Errors - le code d'erreur actuel du contrôleur avec une courte description</li>
         <li>Logbook - pourquoi l'écran s'est éteint de lui-même (arrêt automatique ou défaut du firmware) ; les entrées peuvent être effacées</li>
         <li>SERVICE - un mot de passe à 4 chiffres : pour ouvrir SERVICE, à la mise en marche (protège le vélo contre une utilisation non autorisée) et pour Assist Level Programming, qui peut aussi être masqué dans le menu</li>
+        <li>Power ON in STREET/NORMAL - l'écran démarre toujours en STREET ou NORMAL</li>
         <li>Test de l'écran et infos : version du firmware, matériel et contrôleur choisi</li>
       </ul>
     </div>

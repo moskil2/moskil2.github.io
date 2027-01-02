@@ -260,7 +260,7 @@
       <p class="lede">Własny firmware, który całkowicie zastępuje fabryczny firmware SW102 - nowy kokpit, pełne menu ustawień i aktualizacje przez Bluetooth (OTA), napisany od zera dla sterowników silników centralnych Bafang (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), z oryginalnym firmware Bafang albo otwartym BBS-FW.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Zobacz na GitHubie &rarr;</a>
-        <span class="badge-warn">v0.3.5</span>
+        <span class="badge-warn">v0.3.9</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -358,20 +358,43 @@
       <h2>Wszystko, co pokazuje fabryczny wyświetlacz - na nowo.</h2>
       <ul>
         <li>Napięcie i procent baterii (Standard albo Precyzyjny - liczony lokalnie z mierzonego napięcia)</li>
-        <li>Prędkość dużymi cyframi - trzy układy przełączane krótkim naciśnięciem M: standardowy, jeszcze większa prędkość bez części dziesiętnej i ekran danych</li>
-        <li>Moc silnika w watach albo prąd baterii w amperach - do wyboru w menu</li>
+        <li>Prędkość dużymi cyframi - cztery układy przełączane krótkim naciśnięciem M: standardowy, jeszcze większa prędkość bez części dziesiętnej, duży kontrast (duża prędkość, moc i poziom wspomagania, większe ikony) i ekran danych</li>
+        <li>Moc silnika w watach albo prąd baterii w amperach - do wyboru w menu; z "Smooth Power At Display" wartość zmienia się mniejszymi krokami</li>
         <li>Poziom wspomagania - dwa układy do wyboru, ze wskaźnikiem słupkowym albo ze strzałkami, plus ikony stanu światła, Bluetooth i hamulca</li>
         <li>Dystans trasy z jednym miejscem po przecinku, liczony dokładnie przy każdej prędkości, oraz licznik całkowity i szacowany zasięg na podstawie Twojej historii jazdy</li>
         <li>Średnie i bieżące zużycie energii (Wh/km albo Wh/milę)</li>
         <li>Ekran danych: dystans trasy, średnia i maksymalna prędkość, czas całkowity i czas jazdy, maksymalny prąd i moc, zużycie, zużyta energia - zapamiętywane po wyłączeniu i kasowane tylko przez reset trasy</li>
-        <li>Zmiana poziomu wspomagania pokazuje nowy poziom dużą cyfrą na środku, z napisem "PAS" pod spodem, przez 1,5 sekundy - zawsze na ekranie danych, a na dwóch pozostałych układach, gdy włączone jest "PAS Popup"</li>
+        <li>Zmiana poziomu wspomagania pokazuje nowy poziom dużą cyfrą na środku, z napisem "PAS" pod spodem - zawsze na ekranie danych, a na trzech pozostałych układach, gdy włączone jest "PAS Popup" (domyślnie tak). Czas można ustawić od 0,25 do 2 sekund</li>
         <li>STREET/RACE (oryginalny firmware Bafang): druga, niezależna tabela poziomów wspomagania, przechowywana w wyświetlaczu. Przytrzymaj UP + DOWN przez 3 sekundy, żeby przełączyć; aktywny profil (S lub R) widać na górnym pasku.</li>
+        <li>NORMAL/SPORT (oryginalny firmware Bafang): przełącza między dwoma zakresami poziomów wspomagania sterownika, po 3 albo 5 poziomów - nic nie jest zapisywane w sterowniku. Przytrzymaj UP + DOWN przez 3 sekundy, żeby przełączyć; N lub S widać na górnym pasku.</li>
         <li>Z BBS-FW przytrzymaj UP + DOWN przez 3 sekundy, żeby przełączyć Standard/Sport - działa to jak przycisk SPORT</li>
         <li>Trip, przebieg i statystyki są zapisywane co minutę w czasie jazdy i 30 sekund po zatrzymaniu - wyłączenie baterii nie kasuje przejazdu</li>
       </ul>
     </div>
     <div class="shot-card" style="margin: 0;">
       <img src="/sw102/img/cockpit_a.jpg" alt="Zbliżenie kokpitu SW102" class="zoomable">
+    </div>
+  </section>
+
+  <!-- FOUR COCKPITS -->
+  <section class="wrap" style="padding-top:0; padding-bottom:96px;">
+    <div class="shots">
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_1.png" alt="SW102 Kokpit 1 - standardowy" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Kokpit 1 - standardowy</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_2.png" alt="SW102 Kokpit 2 - duża prędkość" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Kokpit 2 - duża prędkość</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_3.png" alt="SW102 Kokpit 3 - duży kontrast" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Kokpit 3 - duży kontrast</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_4.png" alt="SW102 Kokpit 4 - ekran danych" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Kokpit 4 - ekran danych</p>
+      </div>
     </div>
   </section>
 
@@ -390,10 +413,11 @@
         <li>Controller - oryginalny firmware Bafang (OEM) albo BBS-FW</li>
         <li>Programowanie poziomów wspomagania - programowanie sterownika prosto z wyświetlacza (patrz niżej)</li>
         <li>Statystyki - przebieg, średnia prędkość i średnie zużycie, zużyta energia, czas pracy, maksymalna moc i prąd przez cały czas życia wyświetlacza</li>
-        <li>Trip History - ostatnie 10 tripów z czasem jazdy; otwórz trip, żeby zobaczyć jego wartości albo go usunąć</li>
+        <li>Trip History - ostatnie 50 tripów z czasem jazdy; otwórz trip, żeby zobaczyć jego wartości albo go usunąć</li>
         <li>Active Errors - aktualny kod błędu sterownika z krótkim opisem</li>
         <li>Logbook - dlaczego wyświetlacz sam się wyłączył (automatyczne wyłączenie albo błąd firmware); wpisy można wyczyścić</li>
         <li>SERVICE - jedno 4-cyfrowe hasło: do otwarcia SERVICE, przy włączaniu (chroni rower przed użyciem przez osoby niepowołane) i do Assist Level Programming, które można też ukryć w menu</li>
+        <li>Power ON in STREET/NORMAL - wyświetlacz zawsze startuje w STREET albo NORMAL</li>
         <li>Test ekranu i informacje: wersja firmware, sprzęt i wybrany sterownik</li>
       </ul>
     </div>

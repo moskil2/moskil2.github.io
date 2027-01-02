@@ -260,7 +260,7 @@
       <p class="lede">Egen fastvare som erstatter den originale SW102-fastvaren fullstendig - en ny cockpit, en full innstillingsmeny og Bluetooth OTA-oppdateringer, bygd fra bunnen av for Bafang-kontrollere for midtmotor (BBS01/<wbr>BBS02/<wbr>BBSHD/<wbr>M400/<wbr>M420/<wbr>M620), med original Bafang-fastvare eller BBS-FW med åpen kildekode.</p>
       <div class="hero-ctas">
         <a class="btn-github" href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE" target="_blank" rel="noopener">Se på GitHub &rarr;</a>
-        <span class="badge-warn">v0.3.5</span>
+        <span class="badge-warn">v0.3.9</span>
       </div>
       <div class="hero-foot mono">
         <span>nRF51822</span>
@@ -358,20 +358,43 @@
       <h2>Alt et originaldisplay viser - i ny utgave.</h2>
       <ul>
         <li>Batterispenning og -prosent (Standard, eller Presis - beregnet lokalt fra målt spenning)</li>
-        <li>Fart med store tall - tre oppsett, byttes med et kort trykk på M: standard, fart i hele tall enda større, og en dataskjerm</li>
-        <li>Motoreffekt i watt, eller batteristrøm i ampere - du velger i menyen</li>
+        <li>Fart med store tall - fire oppsett, byttes med et kort trykk på M: standard, fart i hele tall enda større, høy kontrast (stor fart, effekt og assistnivå, større ikoner), og en dataskjerm</li>
+        <li>Motoreffekt i watt, eller batteristrøm i ampere - du velger i menyen; med "Smooth Power At Display" endres verdien i mindre trinn</li>
         <li>Assistnivå - to valgbare oppsett, med søyle- eller pilvisning, pluss statusikoner for lys, Bluetooth og brems</li>
         <li>Turdistanse med én desimal, telt nøyaktig ved alle farter, pluss kilometerteller og en beregnet rekkevidde basert på din egen kjørehistorikk</li>
         <li>Gjennomsnittlig og nåværende energiforbruk (Wh/km eller Wh/mile)</li>
         <li>Dataskjerm: turdistanse, snitt- og toppfart, total tid og kjøretid, maks strøm og effekt, forbruk, brukt energi - huskes etter avslåing og slettes bare ved Trip-nullstilling</li>
-        <li>Et bytte av assistnivå viser det nye nivået stort midt på skjermen, med "PAS" under, i 1,5 sekunder - alltid på dataskjermen, og på de to andre oppsettene når "PAS Popup" er slått på</li>
+        <li>Et bytte av assistnivå viser det nye nivået stort midt på skjermen, med "PAS" under - alltid på dataskjermen, og på de tre andre oppsettene når "PAS Popup" er slått på (standard). Tiden kan stilles fra 0,25 til 2 sekunder</li>
         <li>STREET/RACE (original Bafang-fastvare): en andre, uavhengig tabell med assistnivåer, lagret på displayet. Hold UP + DOWN i 3 sekunder for å bytte; den aktive profilen (S eller R) vises i topplinjen.</li>
+        <li>NORMAL/SPORT (original Bafang-fastvare): bytter mellom to områder av kontrollerens egne assistnivåer, med 3 eller 5 nivåer hver - ingenting skrives til kontrolleren. Hold UP + DOWN i 3 sekunder for å bytte; N eller S vises i topplinjen.</li>
         <li>Med BBS-FW holder du UP + DOWN i 3 sekunder for å bytte mellom Standard og Sport - det fungerer som SPORT-knappen</li>
         <li>Tur, kilometerteller og statistikk lagres hvert minutt under kjøring og 30 sekunder etter at du stopper - å slå av batteriet gjør ikke at turen går tapt</li>
       </ul>
     </div>
     <div class="shot-card" style="margin: 0;">
       <img src="/sw102/img/cockpit_a.jpg" alt="Nærbilde av SW102-cockpiten" class="zoomable">
+    </div>
+  </section>
+
+  <!-- FOUR COCKPITS -->
+  <section class="wrap" style="padding-top:0; padding-bottom:96px;">
+    <div class="shots">
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_1.png" alt="SW102 Cockpit 1 - standard" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 1 - standard</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_2.png" alt="SW102 Cockpit 2 - stor fart" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 2 - stor fart</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_3.png" alt="SW102 Cockpit 3 - høy kontrast" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 3 - høy kontrast</p>
+      </div>
+      <div class="shot-card">
+        <img src="/sw102/img/cockpit_4.png" alt="SW102 Cockpit 4 - dataskjerm" class="zoomable" loading="lazy" style="padding:10px 8px; background:#000;">
+        <p>Cockpit 4 - dataskjerm</p>
+      </div>
     </div>
   </section>
 
@@ -390,10 +413,11 @@
         <li>Controller - original Bafang-fastvare (OEM) eller BBS-FW</li>
         <li>Programmering av assistnivåer - programmer kontrolleren rett fra displayet (se nedenfor)</li>
         <li>Statistikk - kilometerteller, snittfart og snittforbruk, brukt energi, driftstid, maksimal effekt og strøm over hele displayets levetid</li>
-        <li>Trip History - de 10 siste turene med kjøretid; åpne en tur for å se verdiene eller slette den</li>
+        <li>Trip History - de 50 siste turene med kjøretid; åpne en tur for å se verdiene eller slette den</li>
         <li>Active Errors - kontrollerens gjeldende feilkode med en kort beskrivelse</li>
         <li>Logbook - hvorfor displayet slo seg av selv (automatisk avslåing eller fastvarefeil); oppføringene kan slettes</li>
         <li>SERVICE - ett 4-sifret passord: for å åpne SERVICE, ved påslåing (beskytter sykkelen mot uautorisert bruk) og for Assist Level Programming, som også kan skjules i menyen</li>
+        <li>Power ON in STREET/NORMAL - displayet starter alltid i STREET eller NORMAL</li>
         <li>Skjermtest og info: fastvareversjon, maskinvare og valgt kontroller</li>
       </ul>
     </div>
